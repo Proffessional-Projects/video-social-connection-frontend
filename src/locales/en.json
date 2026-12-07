@@ -1,0 +1,1058 @@
+{
+  "common": {
+    "appName": "Vids.so",
+    "proPlan": "Pro Plan",
+    "select": "Select",
+    "noOptionsAvailable": "No options available",
+    "noInternetConnection": "No internet Found. Try Again after checking your internet connection.",
+    "logoAlt": "Vids.so Logo",
+    "openMenu": "Open menu",
+    "logo": "Vids.so",
+    "beta": "Beta",
+    "browse": "Browse",
+    "noDataAvailable": "No data available",
+    "dashboard": "Dashboard",
+    "howItWorks": "How It Works",
+    "becomeVendor": "Become a Vendor",
+    "messages": "Messages",
+    "settings": "Settings",
+    "signOut": "Sign Out",
+    "signIn": "Sign In",
+    "view": "View",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "user": "User",
+    "delete": "Delete",
+    "clickToUploadVideo": "Click to upload video",
+    "orDragAndDrop": "or drag and drop",
+    "mp4MovUpTo500mb": "MP4, MOV up to 500MB",
+    "disconnect": "Disconnect",
+    "noResultsFound": "No results found",
+    "uploadImagesLabel": "Upload images",
+    "uploadImagesFormats": "JPEG, PNG, WebP up to 5MB each",
+    "uploadChooseFiles": "Choose files",
+    "uploadLimitReached": "Limit reached",
+    "uploadPanelHint": "Use clear, well-lit images. JPEG, PNG, WebP up to 5MB each.",
+    "uploadPanelTitle": "Drag and drop images here, or click to browse",
+    "uploadPanelSubtitle": "Supports JPEG, PNG, WebP up to 5MB each",
+    "uploadPanelSelectImages": "Select Images",
+    "accessRestrictedTitle": "Access restricted",
+    "accessRestrictedDescription": "You don't have permission to view this section of the dashboard. Please check your account role or navigate to an available tab.",
+    "passwordGateTitle": "Enter password to continue",
+    "passwordGateSubtitle": "This application is password protected.",
+    "passwordGatePlaceholder": "Enter app password",
+    "passwordGateError": "Incorrect password. Please try again.",
+    "passwordGateSubmit": "Unlock",
+    "goToHome": "Go to Home",
+    "loading": "Loading...",
+    "searchPlaceholder": "Search...",
+    "all": "All",
+    "fields": {
+      "userName": "Username",
+      "emailOrUsername": "Email or Username",
+      "address": "Address",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "fullName": "Full Name",
+      "phone": "Phone Number",
+      "businessName": "Business Name",
+      "pinLocation": "Pin Location",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "addressPlaceholder": "Enter Address"
+    },
+    "card": {
+      "addPhotos": "Add photos",
+      "outOfStock": "Out of stock",
+      "lowStock": "Low stock",
+      "lowStockSuffix": "left",
+      "inStockPrefix": "In stock",
+      "inStockSuffix": "available",
+      "bookNow": "Book now",
+      "addToCart": "Add to cart",
+      "askQuestion": "Ask question",
+      "editListing": "Edit listing",
+      "deactivateListing": "Deactivate listing",
+      "activateListing": "Activate listing",
+      "listingActionsLabel": "Listing actions",
+      "statusActive": "Active",
+      "statusInactive": "Inactive"
+    },
+    "weekdays": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "viralContent": "Viral Content",
+    "shortsAnalytics": "Shorts Analytics",
+    "advancedSearch": "Advanced Search",
+    "competitorFinder": "Competitor Finder",
+    "scriptAnalyzerRewriter": "Script Analyzer & Rewriter",
+    "generateTranscript": "Fetch Transcript",
+    "manualPosting": "Reposting",
+    "billing": "Billing",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "billing": {
+    "header": {
+      "title": "Billing & Subscription",
+      "subtitle": "Manage your subscription and billing information"
+    },
+    "billingCycle": {
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "save": "Save 20%"
+    },
+    "currentPlan": {
+      "title": "Current Plan: {{plan}}",
+      "autoRecharge": "Set auto recharge",
+      "cancelling": "Cancelling",
+      "resumeSubscription": "Resume Subscription",
+      "updateCard": "Update Card",
+      "cancelPlan": "Cancel Plan",
+      "nextBillingDate": "Next billing date: {{date}}",
+      "summary": {
+        "paidMonthly": "Billed monthly at ${{price}}/month",
+        "free": "Free plan"
+      }
+    },
+    "plans": {
+      "mostPopular": "Most Popular",
+      "current": "Current Plan",
+      "select": "Select Plan",
+      "period": {
+        "monthly": "month",
+        "yearly": "year"
+      }
+    },
+    "paymentMethod": {
+      "title": "Payment Methods",
+      "expires": "Expires {{exp}}",
+      "update": "Update",
+      "addCard": "Add card",
+      "setDefault": "Set as default",
+      "delete": "Delete",
+      "view": "View details",
+      "defaultBadge": "Default",
+      "noCards": "No payment methods yet.",
+      "addFirstCard": "Add a card to pay for subscriptions."
+    },
+    "history": {
+      "title": "Billing History",
+      "download": "Download PDF",
+      "viewInvoice": "View invoice",
+      "viewPdf": "View PDF",
+      "columns": {
+        "date": "Date",
+        "description": "Description",
+        "amount": "Amount",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "status": "Status",
+        "invoice": "Invoice #",
+        "action": "Actions"
+      }
+    },
+    "modals": {
+      "addCard": {
+        "title": "Add card",
+        "paymentMethodIdPlaceholder": "Stripe Payment Method ID (e.g. pm_xxx)",
+        "submit": "Add card",
+        "cancel": "Cancel"
+      },
+      "deleteCard": {
+        "title": "Remove card?",
+        "description": "This card will be removed from your account. You can add it again later.",
+        "confirm": "Remove",
+        "cancel": "Cancel"
+      },
+      "cancelSubscription": {
+        "title": "Cancel subscription?",
+        "description": "You’ll lose access to Pro features at the end of the billing period.",
+        "confirm": "Yes, cancel",
+        "cancel": "Keep subscription"
+      },
+      "resumeSubscription": {
+        "title": "Resume subscription?",
+        "description": "Your subscription will be active again and you'll be charged at the next billing date.",
+        "confirm": "Yes, resume",
+        "cancel": "Cancel"
+      },
+      "confirmSubscription": {
+        "title": "Subscribe to {{plan}}?",
+        "descriptionCheckout": "You will be redirected to complete payment securely. Your subscription starts after payment.",
+        "descriptionUpgrade": "Your plan will be upgraded immediately. You may be charged a prorated amount.",
+        "descriptionDowngrade": "Your plan will change at the end of your current billing period. You will keep your current features until then.",
+        "confirm": "Continue",
+        "cancel": "Cancel"
+      }
+    },
+    "toasts": {
+      "selectedPlan": "Selected {{plan}}. Redirecting to checkout...",
+      "updatePaymentMethod": "Redirecting to update payment method...",
+      "downloadInvoice": "Downloading {{invoiceId}}...",
+      "subscriptionCancelled": "Subscription cancelled. You will have access until {{date}}.",
+      "upgraded": "Upgraded to {{plan}}",
+      "downgradeScheduled": "Downgrade to {{plan}} scheduled for next billing cycle",
+      "checkoutSuccess": "Subscription active. Welcome!"
+    },
+    "dates": {
+      "nextBilling": "December 11, 2024",
+      "accessUntil": "Dec 11, 2024"
+    }
+  },
+  "analyticsSection": {
+    "stats": {
+      "totalCustomers": {
+        "label": "Total Customers",
+        "helperText": "All time"
+      },
+      "repeatCustomers": {
+        "label": "Repeat Customers",
+        "helperText": "Loyal clients"
+      },
+      "averageClv": {
+        "label": "Average CLV",
+        "helperText": "Customer lifetime value"
+      },
+      "completedEvents": {
+        "label": "Completed Events",
+        "helperText": "Successful bookings"
+      }
+    },
+    "monthlyPerformance": {
+      "title": "Monthly Performance",
+      "rightLabel": "Revenue"
+    }
+  },
+  "settings": {
+    "profileSettings": {
+      "header": {
+        "title": "Profile & Settings",
+        "subtitle": "Manage your account and preferences"
+      },
+      "profileInfo": {
+        "title": "Profile Information",
+        "fullName": "Username",
+        "email": "Email Address",
+        "save": "Save Changes",
+        "saved": "Saved!"
+      },
+      "niches": {
+        "title": "Content Niches",
+        "none": "No niches selected"
+      },
+      "connectedAccounts": {
+        "title": "Connected Accounts",
+        "connected": "Connected",
+        "notConnected": "Not connected",
+        "connect": "Connect",
+        "disconnect": "Disconnect"
+      },
+      "changePassword": {
+        "title": "Change Password",
+        "currentPassword": "Current Password",
+        "newPassword": "New Password",
+        "confirmNewPassword": "Confirm New Password",
+        "updatePassword": "Update Password",
+        "errors": {
+          "required": "Please fill in all password fields",
+          "mismatch": "New passwords do not match"
+        },
+        "success": "Password changed successfully!"
+      },
+      "savedContent": {
+        "title": "Saved Content",
+        "savedVideos": "Saved Videos",
+        "savedScripts": "Saved Scripts"
+      },
+      "dangerZone": {
+        "title": "Danger Zone",
+        "deleteTitle": "Delete Account",
+        "deleteDescription": "Permanently delete your account and all associated data",
+        "delete": "Delete"
+      },
+      "toasts": {
+        "profileUpdated": "Profile updated",
+        "platformConnected": "{{platform}} connected",
+        "platformDisconnected": "{{platform}} disconnected"
+      },
+      "modals": {
+        "deleteAccount": {
+          "title": "Delete account?",
+          "description": "This action cannot be undone. All your data will be permanently deleted. Please enter your password to confirm account deletion.",
+          "descriptionGoogle": "This action cannot be undone. Are you sure you want to delete your account? Request the otp via this link.",
+          "otpDescription": "Enter the 6-digit code sent to {{email}}",
+          "getOtp": "Get OTP",
+          "warning": "Please enter your password to confirm account deletion.",
+          "passwordLabel": "Password",
+          "passwordPlaceholder": "Enter your password to confirm",
+          "confirm": "Yes, delete",
+          "cancel": "Cancel",
+          "success": "Account deleted successfully"
+        }
+      }
+    },
+    "profile": {
+      "title": "Profile Information",
+      "subtitle": "Complete your profile to help customers find and trust your services.",
+      "changeAvatar": "Change Avatar",
+      "businessNameLabel": "Business Name (Optional)",
+      "businessNamePlaceholder": "Your business or company name",
+      "locationLabel": "Location (Optional)",
+      "locationPlaceholder": "City, State or Area you serve",
+      "bioLabel": "Bio (Optional)",
+      "bioPlaceholder": "Tell us about yourself and your services",
+      "vendorTypeLabel": "Vendor Type (Optional)",
+      "vendorTypePlaceholder": "Select your vendor type",
+      "removeAvatar": "Remove",
+      "saveChanges": "Save Changes"
+    },
+    "changePassword": {
+      "title": "Change Password",
+      "subtitle": "Update your password to keep your account secure.",
+      "currentPasswordLabel": "Current Password",
+      "currentPasswordPlaceholder": "Enter your current password",
+      "newPasswordLabel": "New Password",
+      "newPasswordPlaceholder": "Enter your new password",
+      "confirmNewPasswordLabel": "Confirm New Password",
+      "confirmNewPasswordPlaceholder": "Confirm your new password",
+      "changePasswordButton": "Change Password",
+      "updatePasswordButton": "Update Password"
+    },
+    "stripe": {
+      "title": "Payouts via Stripe",
+      "subtitle": "Connect your account to receive payouts securely.",
+      "status": {
+        "default": "Finish onboarding to start receiving payouts.",
+        "error": "Unable to fetch status. Please try again.",
+        "loading": "Checking onboarding status...",
+        "connected": "Your account is connected to Stripe."
+      },
+      "balanceTitle": "Current balance",
+      "balanceLoading": "Fetching current balance...",
+      "balanceError": "Unable to fetch balance. Please try again.",
+      "availableLabel": "Available",
+      "pendingLabel": "Pending",
+      "cta": {
+        "connected": "Open Stripe connected account",
+        "onboarding": "Complete Stripe onboarding"
+      }
+    }
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUp": "Sign Up",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember me",
+    "signInSubtitle": "Sign in to your account",
+    "orContinueWith": "Or continue with",
+    "google": "Google",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?",
+    "createAccount": "Create Account",
+    "createAccountSubtitle": "Start growing your content today",
+    "accountType": "Account Type",
+    "chooseRole": "Choose your role",
+    "resetPasswordDescription": "Enter your email address and we'll send you a link to reset your password.",
+    "sendResetLink": "Send Reset Link",
+    "backToSignIn": "Back to Sign In",
+    "termsAgreement": "By continuing, you agree to our",
+    "termsOfService": "Terms of Service",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy",
+    "error": "Error",
+    "modalTitles": {
+      "signIn": "Welcome Back!",
+      "signUp": "Join PartyGo!",
+      "otpVerification": "Verify Your Email",
+      "resetPassword": "Reset Password"
+    },
+    "accountTypes": {
+      "customer": "Party Host (Customer)",
+      "vendor": "Party Vendor (Business)"
+    },
+    "placeholders": {
+      "email": "your@email.com",
+      "emailOrUsername": "your@email.com or yourusername",
+      "userName": "yourusername",
+      "password": "••••••••",
+      "fullName": "Your username",
+      "phone": "(555) 123-4567",
+      "address": "Enter Address",
+      "businessName": "Your business name",
+      "latitude": "Latitude",
+      "longitude": "Longitude"
+    },
+    "otpDescription": "Enter the 6-digit code sent to your email address.",
+    "haveNotReceivedOtp": "Haven't received a verification code in your email?",
+    "resendOtp": "Resend OTP",
+    "verifyOtp": "Verify Code",
+    "businessDocumentsOptional": "Business documents",
+    "otpWillExpireIn": "OTP will expire in",
+    "otpExpiredMessage": "OTP has expired. Please request a new code.",
+    "resetPassword": "Reset Password",
+    "resetPasswordSubtitle": "Create a new password for your account.",
+    "vendorOnboardingTitle": "Complete Vendor Profile",
+    "vendorOnboardingDescription": "Tell us more about your business to complete your vendor profile.",
+    "vendorOnboardingSubmit": "Complete Onboarding"
+  },
+  "onboarding": {
+    "onboardingCompleted": "Onboarding completed successfully!",
+    "errors": {
+      "invalidNiches": "Invalid niche selected. Please choose from the list."
+    },
+    "step1": {
+      "title": "Choose Your Content Niches",
+      "subtitle": "Select the topics you create content about",
+      "continue": "Continue"
+    },
+    "step2": {
+      "title": "Connect Your Platforms",
+      "subtitle": "Optional: Connect your social media accounts",
+      "connect": "Connect",
+      "connected": "Connected",
+      "back": "Back",
+      "getStarted": "Get Started",
+      "platforms": {
+        "tiktok": {
+          "label": "TikTok",
+          "subtitle": "Connect your TikTok account"
+        },
+        "instagram": {
+          "label": "Instagram",
+          "subtitle": "Connect your Instagram account"
+        },
+        "youtube": {
+          "label": "YouTube",
+          "subtitle": "Connect your YouTube account"
+        }
+      }
+    }
+  },
+  "status": {
+    "new_requests": "New Requests",
+    "confirmed": "Confirmed",
+    "in_progress": "In Progress",
+    "ready_for_pickup": "Ready for Pickup",
+    "out_for_delivery": "Out for Delivery",
+    "delivered": "Delivered",
+    "in_use": "In Use",
+    "awaiting_return": "Awaiting Return",
+    "returned": "Returned",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "actions": {
+    "confirm": "Accept booking",
+    "markReadyForPickup": "Mark as Ready for Pickup",
+    "markOutForDelivery": "Mark as Out for Delivery",
+    "startJob": "Start Job",
+    "markPickedUp": "Mark as Picked Up",
+    "markDelivered": "Mark as Delivered",
+    "markInUse": "Mark In Use",
+    "markAwaitingReturn": "Mark as Awaiting Return",
+    "markReturned": "Mark as Returned",
+    "markCompleted": "Mark as Completed",
+    "completeJob": "Complete Job"
+  },
+  "sortOptions": {
+    "mostUrgent": "Most urgent",
+    "newest": "Newest",
+    "oldest": "Oldest",
+    "highestPrice": "Highest price",
+    "lowestPrice": "Lowest price"
+  },
+  "modals": {
+    "acceptLabel": "Confirm Booking",
+    "acceptDescription": "Are you sure you want to accept this booking? This will update the booking status.",
+    "declineLabel": "Cancel Booking",
+    "declineDescription": "Are you sure you want to cancel this booking? This action cannot be undone.",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "cancelBooking": "Cancel Booking",
+    "back": "Back",
+    "bookModal": {
+      "title": "Book {{title}}",
+      "selectDate": "Select Date",
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "duration": "Duration",
+      "selectTime": "Select time",
+      "specialRequests": "Special Requests",
+      "specialRequestsPlaceholder": "Add any special requests or notes...",
+      "bookingSummary": "Booking Summary",
+      "pricePerDay": "Price per day",
+      "durationLabel": "Duration",
+      "totalPrice": "Total Price",
+      "paymentInstruction": "After booking, you'll receive payment instructions with reference:",
+      "bookNow": "Book Now",
+      "cancel": "Cancel"
+    }
+  },
+  "validation": {
+    "auth": {
+      "allFieldsRequired": "All fields are required",
+      "passwordRequired": "*Password is required",
+      "otpRequired": "*OTP is required",
+      "otpMustBe4Digits": "*OTP must be 6 digits",
+      "imageRequired": "*Image is required",
+      "emailRequired": "*Email is required",
+      "emailInvalid": "*Please enter a valid email address",
+      "usernameMinLength": "*Username must be at least 3 characters",
+      "usernameRequired": "*Username is required",
+      "nameRequired": "*Name is required",
+      "passwordMinLength": "*Password must be at least 8 characters",
+      "passwordLowercase": "*Password must contain at least one lowercase letter",
+      "passwordUppercase": "*Password must contain at least one uppercase letter",
+      "passwordNumber": "*Password must contain at least one number",
+      "passwordSpecialChar": "*Password must contain at least one special character",
+      "passwordsMustMatch": "*Passwords must match",
+      "confirmPasswordRequired": "*Please confirm your password",
+      "newPasswordMustBeDifferent": "*New password must be different from current password",
+      "currentPasswordRequired": "*Current password is required",
+      "otpLength": "*OTP must be exactly 6 digits",
+      "otpNumbersOnly": "*OTP must contain only numbers",
+      "phoneRequired": "*Phone is required",
+      "phoneInvalid": "*Please enter a valid phone number",
+      "addressRequired": "*Address is required",
+      "usernameMaxLength": "*Username must be at most 20 characters",
+      "usernameInvalid": "*Username can only contain letters, numbers, and underscores, and cannot start or end with an underscore"
+    },
+    "manualPosting": {
+      "mustKeepAtLeastOnePlatformConnected": "You must keep at least one platform connected."
+    }
+  },
+  "messages": {
+    "threadType": {
+      "booking": "Booking",
+      "inquiry": "Inquiry"
+    },
+    "status": {
+      "active": "Active",
+      "archived": "Archived"
+    },
+    "input": {
+      "placeholder": "Type your message, then press Send",
+      "hint": "Be clear and include dates or details. Vendors usually reply within a day.",
+      "gotIt": "Got it"
+    }
+  },
+  "messagesPage": {
+    "title": "Messages",
+    "subtitle": "Start a conversation by messaging a vendor or customer",
+    "emptyHeading": "No messages yet",
+    "emptyDescription": "Start a conversation by messaging a vendor or customer",
+    "noMoreMessages": "No more messages",
+    "loadingMore": "Loading more...",
+    "selectConversation": "Select a conversation",
+    "chooseMessageThread": "Choose a message thread from the list to start chatting",
+    "noMessagesYet": "No messages yet. Start the conversation!"
+  },
+  "dashboardOverview": {
+    "fallbackName": "there",
+    "welcomeBack": "Welcome back, {{name}}!",
+    "subtitle": "Here's what's happening with your content today",
+    "stats": {
+      "savedVideos": "Saved Videos",
+      "savedScripts": "Saved Scripts",
+      "channelsAnalyzed": "Channels Analyzed",
+      "postsThisMonth": "Posts This Month"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "getStarted": "Get started",
+      "items": {
+        "findViralContent": "Find Viral Content",
+        "analyzeChannel": "Analyze Channel",
+        "advancedSearch": "Advanced Search",
+        "findCompetitors": "Find Competitors",
+        "analyzeScript": "Analyze Script and Rewriter",
+        "postContent": "Post Content"
+      }
+    },
+    "recentlySavedVideos": {
+      "title": "Recently Saved Videos",
+      "empty": "No videos saved yet.",
+      "viewAll": "View all"
+    },
+    "recentlySavedScripts": {
+      "title": "Recently Saved Scripts",
+      "viewAll": "View all",
+      "empty": "No scripts saved yet.",
+      "items": {
+        "fitnessHook": {
+          "title": "Fitness Motivation Hook",
+          "status": "Analyzed",
+          "time": "2 hours ago"
+        },
+        "productReview": {
+          "title": "Product Review Template",
+          "status": "Rewritten",
+          "time": "5 hours ago"
+        },
+        "storytelling": {
+          "title": "Storytelling Framework",
+          "status": "Analyzed",
+          "time": "1 day ago"
+        }
+      }
+    }
+  },
+  "viralContent": {
+    "header": {
+      "title": "Viral Content Discovery",
+      "subtitle": "Discover trending content from TikTok and Instagram"
+    },
+    "nicheSearch": "Niche Search",
+    "aiSearch": "AI Search",
+    "empty": {
+      "heading": "No viral videos found",
+      "description": "Try adjusting your filters or search to discover trending videos."
+    },
+    "searchCta": {
+      "heading": "Find viral content",
+      "description": "Set your filters and click Search to discover trending videos."
+    },
+    "semanticEmpty": {
+      "heading": "No results found",
+      "description": "Try a different search query or adjust your filters."
+    },
+    "searchError": "Search failed",
+    "meta": {
+      "showingCount": "Showing {{count}} viral videos",
+      "savedToIdeaBoard": "{{count}} videos saved to Idea Board"
+    },
+    "videoNotAvailable": "Video not available",
+    "openInNewTab": "Open in new tab",
+    "watchOnInstagram": "Watch on Instagram",
+    "instagramPreviewMessage": "Instagram videos can't be played in the preview. Open the link below to watch.",
+    "filters": {
+      "dailyTrending": "Daily Trending",
+      "weeklyTrending": "Weekly Trending",
+      "filtersButton": "Filters",
+      "search": "Search",
+      "reset": "Reset filters",
+      "niches": "Niches",
+      "selectNiches": "Select niches",
+      "region": "Region",
+      "duration": "Duration",
+      "minViews": "Min Views",
+      "sortBy": "Sort By",
+      "sortByOptions": {
+        "views": "Views",
+        "viralityScore": "Virality Score",
+        "viewVelocity": "View Velocity",
+        "engagementRate": "Engagement Rate",
+        "publishedAt": "Published At",
+        "combinedScore": "Combined Score"
+      },
+      "platform": {
+        "all": "All",
+        "tiktok": "TikTok",
+        "instagram": "Instagram",
+        "youtube": "YouTube"
+      },
+      "durationOptions": {
+        "all": "All Durations",
+        "1to10": "1-10 seconds",
+        "10to20": "10-20 seconds",
+        "20to30": "20-30 seconds",
+        "30plus": "30+ seconds"
+      },
+      "minViewsOptions": {
+        "all": "All Views",
+        "1M": "1M+ views",
+        "2M": "2M+ views",
+        "5M": "5M+ views",
+        "10M": "10M+ views"
+      },
+      "regionOptions": {
+        "all": "All Regions",
+        "us": "United States",
+        "uk": "United Kingdom",
+        "rsa": "South Africa",
+        "ca": "Canada",
+        "au": "Australia",
+        "in": "India"
+      },
+      "timeframe": {
+        "daily": "Daily",
+        "weekly": "Weekly"
+      }
+    },
+    "videoCard": {
+      "viewsLabel": "views",
+      "likesLabel": "likes",
+      "download": "Download",
+      "saveAriaLabel": "Save",
+      "openAriaLabel": "Open"
+    },
+    "stats": {
+      "views": "Views",
+      "likes": "Likes",
+      "comments": "Comments",
+      "shares": "Shares"
+    }
+  },
+  "shortsAnalytics": {
+    "header": {
+      "title": "YouTube Shorts Analytics",
+      "subtitle": "Analyze performance metrics for any YouTube channel's Shorts"
+    },
+    "form": {
+      "channelUrlLabel": "YouTube Channel URL",
+      "channelUrlPlaceholder": "https://youtube.com/@channelname",
+      "analyzeButton": "Analyze Channel"
+    },
+    "channel": {
+      "status": {
+        "growing": "Growing",
+        "stable": "Stable",
+        "declining": "Declining"
+      }
+    },
+    "metrics": {
+      "totalShorts": "Total Shorts",
+      "averageViews": "Average Views",
+      "uploadFrequency": "Upload Frequency",
+      "totalViews": "Total Views"
+    },
+    "trend": {
+      "title": "Weekly Performance Trend (Last 100 Shorts)",
+      "weekLabel": "Week {{count}}"
+    },
+    "outliers": {
+      "title": "Outlier Videos Detected",
+      "description": "{{count}} videos are performing {{multiplier}}x better than the channel average. These videos may contain winning formulas worth analyzing!",
+      "highPerformer": "High Performer",
+      "views": "Views: ",
+      "likes": "Likes: ",
+      "comments": "Comments: ",
+      "listTitle": "Top Outlier Videos",
+      "emptyHeading": "No outlier videos",
+      "emptyDescription": "No outlier videos found"
+    },
+    "noDataMessage": "No data available. Try another channel or try again later. If you have not upgraded to the Pro plan, please upgrade to view your Shorts analytics.",
+    "recent": {
+      "title": "Recent Shorts Performance",
+      "emptyHeading": "No shorts found",
+      "emptyDescription": "Analyze another channel or try again later.",
+      "outlier": "Outlier",
+      "views": "Views: ",
+      "likes": "Likes: ",
+      "comments": "Comments: "
+    }
+  },
+  "transcript": {
+    "header": {
+      "title": "Fetch Transcript",
+      "subtitle": "Fetch video or channel transcripts from YouTube"
+    },
+    "tabs": {
+      "videoTranscript": "Video Transcript",
+      "channelTranscript": "Channel Transcript"
+    },
+    "video": {
+      "label": "YouTube Video URL",
+      "placeholder": "https://www.youtube.com/watch?v=...",
+      "button": "Get Transcript"
+    },
+    "channel": {
+      "label": "YouTube Channel URL",
+      "placeholder": "https://youtube.com/@channelname",
+      "videoCountLabel": "Number of videos",
+      "videoCountPlaceholder": "1-100 (default 20)",
+      "button": "Fetch Transcript"
+    },
+    "result": {
+      "title": "Transcript",
+      "videoTitle": "{{title}}",
+      "foundCount": "{{found}} transcripts found",
+      "unavailableCount": "{{count}} unavailable",
+      "noTranscript": "No transcript available",
+      "downloadCsv": "Download CSV",
+      "downloadJson": "Download JSON"
+    },
+    "card": {
+      "watchNow": "Watch now",
+      "views": "Views:",
+      "likes": "Likes:",
+      "publishedAt": "Published:"
+    }
+  },
+  "advancedSearch": {
+    "header": {
+      "title": "Advanced Creator Search",
+      "subtitle": "Discover and filter YouTube creators by performance metrics"
+    },
+    "filters": {
+      "title": "Search Filters",
+      "showFilters": "Show Filters",
+      "hideFilters": "Hide Filters",
+      "clearAll": "Clear All Filters",
+      "search": "Search",
+      "fields": {
+        "minSubscribers": {
+          "label": "Min Subscribers",
+          "placeholder": "e.g., 10000"
+        },
+        "maxSubscribers": {
+          "label": "Max Subscribers",
+          "placeholder": "e.g., 1000000"
+        },
+        "maxResults": {
+          "label": "Max Results",
+          "placeholder": "e.g., 100"
+        },
+        "maxShorts": {
+          "label": "Max Shorts Count",
+          "placeholder": "e.g., 200"
+        },
+        "minAvgViews": {
+          "label": "Min Avg Views",
+          "placeholder": "e.g., 100000"
+        },
+        "niche": {
+          "label": "Niche",
+          "placeholder": "All Niches",
+          "allOption": "All Niches"
+        },
+        "uploadActivity": {
+          "label": "Upload Activity",
+          "placeholder": "All Activity",
+          "allOption": "All Activity",
+          "daily": "Daily",
+          "weekly": "Weekly",
+          "monthly": "Monthly"
+        },
+        "uploadFrequency": {
+          "minLabel": "Min Upload Frequency",
+          "minPlaceholder": "e.g., 1",
+          "maxLabel": "Max Upload Frequency",
+          "maxPlaceholder": "e.g., 30"
+        },
+        "sortBy": {
+          "label": "Sort By",
+          "lastUpload": "Last Upload",
+          "subscribers": "Subscribers",
+          "placeholder": "Average Views",
+          "avgViews": "Average Views",
+          "shorts": "Shorts Count",
+          "growth": "Growth Rate"
+        }
+      },
+      "validation": {
+        "maxSubscribersLessThanMin": "Max Subscribers must be greater than or equal to Min Subscribers",
+        "maxUploadFreqLessThanMin": "Max Upload Frequency must be greater than or equal to Min",
+        "mustBeZeroOrGreater": "Must be 0 or greater"
+      }
+    },
+    "results": {
+      "title": "Search Results",
+      "loading": "Loading...",
+      "creatorsFound": "{{count}} creators found"
+    },
+    "table": {
+      "columns": {
+        "channel": "Channel",
+        "niche": "Niche",
+        "shorts": "Shorts",
+        "avgViews": "Avg Views",
+        "subscribers": "Subscribers",
+        "growth": "Growth",
+        "lastUpload": "Last Upload",
+        "action": "Action"
+      },
+      "analyze": "Analyze"
+    }
+  },
+  "competitorFinder": {
+    "header": {
+      "title": "Competitor Finder",
+      "subtitle": "Discover similar channels and analyze their content strategy"
+    },
+    "form": {
+      "channelUrlLabel": "Your YouTube Channel URL",
+      "channelUrlPlaceholder": "https://youtube.com/@yourchannel",
+      "findButton": "Find Competitors",
+      "progressLabel": "Finding competitors...",
+      "progressComplete": "Competitor analysis complete",
+      "progressPending": "Started Research",
+      "progressProcessing": "Analyzing channel",
+      "progressCompleted": "Complete"
+    },
+    "analysis": {
+      "title": "Channel Analysis",
+      "subscribers": "Subscribers",
+      "extractedKeywords": "Extracted Keywords:",
+      "detectedNiches": "Detected Niche:",
+      "reasons": "Reasons",
+      "showDetails": "Show Details",
+      "hideDetails": "Hide Details",
+      "commonTitlePatterns": "Common Title Patterns",
+      "commonTags": "Common Tags",
+      "descriptionPatterns": "Description Patterns",
+      "transcriptInsights": "Transcript Insights"
+    },
+    "competitors": {
+      "title": "Similar Competitors (By Content Similarity)",
+      "subscribers": "subscribers",
+      "similarity": "similarity",
+      "commonTopics": "Common Topics:",
+      "avgViews": "avg views",
+      "visitChannel": "Visit Channel",
+      "emptyHeading": "No competitors found",
+      "emptyDescription": "Try analyzing a different channel or adjust your search criteria."
+    },
+    "insights": {
+      "title": "💡 Key Insights",
+      "emptyHeading": "No insights available",
+      "emptyDescription": "Insights will appear here after analysis."
+    }
+  },
+  "scriptSaved": {
+    "title": "Saved Scripts",
+    "subtitle": "View and manage all your analyzed and rewritten scripts",
+    "tabs": {
+      "all": "All",
+      "analyzer": "Analyzer",
+      "rewriter": "Rewriter"
+    },
+    "error": {
+      "title": "Failed to load saved scripts",
+      "fallbackMessage": "Please try again later"
+    },
+    "empty": {
+      "heading": "No saved scripts yet",
+      "description": "Start analyzing or rewriting scripts to see them appear here"
+    },
+    "results": {
+      "showing": "Showing {{count}} of {{total}} scripts",
+      "pageInfo": "(Page {{current}} of {{totalPages}})"
+    }
+  },
+  "scriptAnalyzer": {
+    "header": {
+      "title": "Script Analyzer & Rewriter",
+      "subtitle": "Get AI-powered insights on your script's effectiveness"
+    },
+    "savedScriptCard": {
+      "copySuccess": "Script copied to clipboard!",
+      "typeAnalyzed": "Analyzed",
+      "typeRewritten": "Rewritten",
+      "reference": "Reference:",
+      "engagementScore": "Engagement Score",
+      "tone": "Tone",
+      "notAvailable": "N/A",
+      "keyStrengths": "Key Strengths",
+      "moreStrengths": "+{{count}} more",
+      "retentionIssues": "Retention Issues",
+      "moreIssues": "+{{count}} more",
+      "improvementSuggestions": "Improvement Suggestions",
+      "moreSuggestions": "+{{count}} more"
+    },
+    "analyzer": {
+      "tab": "Analyzer",
+      "scriptLabel": "Your Script",
+      "scriptPlaceholder": "Paste your script here...\n\nExample:\nAre you making these mistakes with your morning routine? I used to wake up tired every single day until I discovered this simple 5-minute hack. In today's video, I'm sharing the exact routine that changed my life...",
+      "characters": "characters",
+      "analyzeButton": "Analyze Script",
+      "analyzing": "Analyzing...",
+      "saveButton": "Save",
+      "hookQuality": "Hook Quality",
+      "pacing": "Pacing",
+      "tone": "Tone",
+      "callToAction": "Call-to-Action",
+      "strengths": "Strengths",
+      "retentionIssues": "Retention Issues",
+      "improvementSuggestions": "Improvement Suggestions",
+      "scoreOutOf": "/10"
+    },
+    "rewriter": {
+      "tab": "Rewriter",
+      "header": {
+        "title": "Script Rewriter (Style Transfer)",
+        "subtitle": "Rewrite your script to match the style of successful creators"
+      },
+      "copiedToClipboard": "Copied to clipboard",
+      "originalScript": "Original Script",
+      "originalScriptPlaceholder": "Paste your original script here...\n\nExample:\nThis video will show you the best morning routine tips. First, wake up early. Then, drink water. Exercise is important too...",
+      "referenceChannel": "Reference Channel",
+      "referenceChannelLabel": "Channel URL",
+      "referenceChannelPlaceholder": "https://youtube.com/@mrbeast",
+      "customInstructions": "Custom Instructions",
+      "feedback": "Feedback",
+      "feedbackLabel": "Feedback (Optional)",
+      "feedbackPlaceholder": "Add any specific feedback or instructions...",
+      "feedbackCharacterLimit": "{{current}}/{{max}} characters",
+      "feedbackMaxLength": "Feedback cannot exceed 150 characters",
+      "howItWorks": "How it works:",
+      "howItWorksStep1": "Enter a reference channel URL",
+      "howItWorksStep2": "AI analyzes their top videos' transcripts",
+      "howItWorksStep3": "Extracts tone, pacing, and style patterns",
+      "howItWorksStep4": "Rewrites your script in that exact style",
+      "rewriteButton": "Rewrite in This Style",
+      "rewriting": "Rewriting Script...",
+      "rewrittenScript": "Rewritten Script",
+      "copy": "Copy",
+      "copied": "Copied!",
+      "save": "Save",
+      "regenerate": "Regenerate",
+      "styleChangesApplied": "🎯 Style Changes Applied",
+      "toneAdjustments": "Tone Adjustments:",
+      "structureChanges": "Structure Changes:",
+      "proTips": "💡 Pro Tips",
+      "proTip1Title": "Choose the Right Reference",
+      "proTip1Description": "Pick creators in your niche with proven success for best results",
+      "proTip2Title": "Keep Your Core Message",
+      "proTip2Description": "The rewriter maintains your key points while adapting the style",
+      "proTip3Title": "Review and Adjust",
+      "proTip3Description": "Always review the output and make it feel authentic to you",
+      "proTip4Title": "Test Different Styles",
+      "proTip4Description": "Try multiple reference channels to find what works best"
+    },
+    "tips": {
+      "title": "💡 Script Writing Tips",
+      "tip1": "Start with a compelling hook in the first 3 seconds",
+      "tip2": "Keep your script concise and fast-paced",
+      "tip3": "Use pattern interrupts to maintain attention",
+      "tip4": "Address your target audience directly",
+      "tip5": "Add emotional triggers and storytelling elements"
+    }
+  },
+  "videoUpload": {
+    "manualPosting": {
+      "title": "Reposting",
+      "subtitle": "Upload and post your content to multiple platforms"
+    },
+    "postDetails": {
+      "title": "Post Details",
+      "captionPlaceholder": "Write your caption here...",
+      "hashtagsPlaceholder": "#viral #trending #fyp",
+      "uploadVideo": "Upload Video",
+      "characters": "characters",
+      "caption": "Caption",
+      "hashtags": "Hashtags",
+      "platforms": "Platforms"
+    },
+    "recentPosts": {
+      "title": "Recent Posts",
+      "emptyHeading": "No posts found",
+      "emptyDescription": "Upload a video to see your recent posts here",
+      "loading": "Loading posts...",
+      "posted": "Posted",
+      "success": "Success",
+      "failed": "Failed"
+    }
+  }
+}
